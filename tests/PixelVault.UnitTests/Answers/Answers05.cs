@@ -41,7 +41,7 @@ public class Answers05
          */
         var paymentService = new SimplePaymentService(fraudScorer.Object, processor.Object);
 
-        var result = await paymentService.ChargeAsync(100.00m, "player@example.com", "4242424242424242", []);
+        var result = await paymentService.ChargeAsync(100.00m, "player@example.com", "4242424242424242", new List<PaymentTransaction>());
 
         /*
          * TODO: verify that the payment was declined with decline code FRAUD_SUSPECTED,

@@ -51,8 +51,8 @@ public class Answers03
             fraudScorer.Assess(input);
         });
 
-        Assert.That(exception!.Message, Does.Contain("must be a non-negative and non-zero value"));
-        Assert.That(exception.ParamName, Is.EqualTo("input.Amount"));
-        Assert.That(exception.ActualValue, Is.EqualTo(-10.00m));
+        Assert.That(exception!.Message, Does.Contain("banana"));
+        Assert.That(exception.ParamName, Is.EqualTo("strawberry"));
+        Assert.That(exception.ActualValue, Is.EqualTo(76.00m));
     }
 }

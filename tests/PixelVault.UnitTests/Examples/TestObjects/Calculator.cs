@@ -26,6 +26,11 @@ public class Calculator
 
     public void Divide(int valueToDivideBy)
     {
-        Total /= valueToDivideBy;
+        if (valueToDivideBy == 0)
+        {
+            throw new DivideByZeroException("Attempted to divide by zero.");
+        }
+        
+        Total = Total / valueToDivideBy;
     }
 }
